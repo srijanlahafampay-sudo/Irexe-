@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>iRexen • Premium Roblox Intelligence</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar">
+    <div class="nav-left">
+        <img src="logo.png" class="nav-logo" alt="iRexen Logo">
+        <span class="nav-title">iRexen</span>
+    </div>
+
+    <div class="nav-right">
+        <a href="#commands">Commands</a>
+        <a href="https://discord.gg/NKJnyNCEA5" target="_blank" class="support-btn">Support</a>
+        <a href="https://discord.com/oauth2/authorize?client_id=1442103668869562368&permissions=2262232222661873&integration_type=0&scope=bot+applications.commands"
+            target="_blank" class="invite-btn">Invite</a>
+
+        <!-- Three Dot Menu -->
+        <div class="menu-dots" id="menuDots">⋮</div>
+    </div>
+</nav>
+
+<!-- FLOATING MENU PANEL -->
+<div class="menu-panel hidden" id="menuPanel">
+    <button class="menu-option" onclick="openSection('docsSection')">📄 Documentation</button>
+    <button class="menu-option" onclick="openSection('termsSection')">📘 Terms of Service</button>
+    <button class="menu-option" onclick="openSection('privacySection')">🔐 Privacy Policy</button>
+    <button class="menu-close" id="menuClose">✕ Close</button>
+</div>
+
+<!-- HERO -->
+<header class="hero">
+    <img src="logo.png" class="hero-logo">
+    <h1 class="hero-title">iRexen</h1>
+    <p class="hero-sub">Your Premium Roblox Intelligence System</p>
+    <p class="hero-desc">GaG • Blox Fruits • Brainrot — Real-time stock alerts delivered with precision.</p>
+
+    <div class="hero-buttons">
+        <a class="btn-gold"
+            href="https://discord.com/oauth2/authorize?client_id=1442103668869562368&permissions=2262232222661873&integration_type=0&scope=bot+applications.commands"
+            target="_blank">Invite Bot</a>
+
+        <a class="btn-outline" href="#commands">View Commands</a>
+    </div>
+</header>
+
+<!-- COMMANDS SECTION -->
+<section class="section" id="commands">
+    <h2 class="section-title">Command Categories</h2>
+
+    <div class="category">
+
+        <h3 class="cat-title">🌱 GaG System</h3>
+        <ul class="cmd-list">
+            <li>gag-stock</li>
+            <li>gag-alerts</li>
+            <li>gag-remove</li>
+        </ul>
+
+        <h3 class="cat-title">🍇 Blox Fruits</h3>
+        <ul class="cmd-list">
+            <li>bloxfruit-stock</li>
+        </ul>
+
+        <h3 class="cat-title">🧠 PVBR System</h3>
+        <ul class="cmd-list">
+            <li>pvbr-stock</li>
+            <li>pvbr-alerts</li>
+            <li>pvbr-alerts-reset</li>
+            <li>pvbr-weather-alerts</li>
+            <li>pvbr-auto-roles</li>
+            <li>pvbr-reaction-role</li>
+            <li>pvbr-show</li>
+        </ul>
+
+        <h3 class="cat-title">👁 Last Seen</h3>
+        <ul class="cmd-list">
+            <li>lastseen-setup</li>
+            <li>lastseen-disable</li>
+            <li>lastseen-show</li>
+        </ul>
+
+        <h3 class="cat-title">⚙ Utility</h3>
+        <ul class="cmd-list">
+            <li>avatar</li>
+            <li>downtracker</li>
+            <li>help</li>
+            <li>ping</li>
+            <li>uptime</li>
+            <li>weather-remove</li>
+            <li>stockremove-pvb</li>
+            <li>middle-man</li>
+        </ul>
+    </div>
+</section>
+
+<!-- DOCUMENTATION SECTION -->
+<section class="section hidden" id="docsSection">
+    <h2 class="section-title">📄 Documentation</h2>
+    <p class="doc-text">
+        iRexen provides fast, reliable Roblox stock tracking for:
+        <br><br>
+        • GaG — Grow a Garden<br>
+        • Blox Fruits Stock<br>
+        • Plant vs Brainrot (PVBR)<br>
+        • Auto roles + Reaction roles<br>
+        • Last seen tracking system<br>
+        • Utility commands for server automation<br><br>
+        Everything is optimized for low latency and clean slash command usage.
+    </p>
+</section>
+
+<!-- TERMS OF SERVICE -->
+<section class="section hidden" id="termsSection">
+    <h2 class="section-title">📘 Terms of Service</h2>
+    <p class="doc-text">
+        By inviting iRexen to your server, you agree to the following:
+        <br><br>
+        • iRexen collects minimal data required for features (server ID, channel ID).<br>
+        • You may not use the bot for harmful, abusive, or illegal activity.<br>
+        • We may remove access to the bot if abuse is detected.<br>
+        • The bot is provided “as-is” with no uptime guarantee.<br><br>
+        iRexen is designed strictly for community and entertainment use.
+    </p>
+</section>
+
+<!-- PRIVACY POLICY -->
+<section class="section hidden" id="privacySection">
+    <h2 class="section-title">🔐 Privacy Policy</h2>
+    <p class="doc-text">
+        iRexen respects all user privacy.
+        <br><br>
+        • We do not store messages.<br>
+        • We only store data required to run features (IDs only).<br>
+        • No personal data is ever sold or shared.<br>
+        • Users may request removal of stored configuration data.<br><br>
+        Your privacy is fully protected.
+    </p>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+    © 2025 iRexen — Crafted with Precision & Luxury
+</footer>
+
+<script>
+// Handle 3-dot menu
+const menuDots = document.getElementById("menuDots");
+const menuPanel = document.getElementById("menuPanel");
+const menuClose = document.getElementById("menuClose");
+
+menuDots.addEventListener("click", () => {
+    menuPanel.classList.toggle("hidden");
+});
+
+menuClose.addEventListener("click", () => {
+    menuPanel.classList.add("hidden");
+});
+
+// Show selected section
+function openSection(sectionId) {
+    document.querySelectorAll(".section").forEach(sec => sec.classList.add("hidden"));
+    document.getElementById(sectionId).classList.remove("hidden");
+    menuPanel.classList.add("hidden");
+}
+</script>
+
+</body>
+</html>
